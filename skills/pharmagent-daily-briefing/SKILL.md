@@ -11,9 +11,12 @@ This skill runs the complete daily pharmacy workflow via the PharmAgent Orchestr
 
 ## When to use
 
+- "Run the daily pharmacy check"
 - "Good morning, run the pharmacy check"
 - "Daily briefing"
+- "Morning briefing"
 - "Run the daily workflow"
+- "Morning check"
 - "What does the pharmacy need today?"
 
 ## As a scheduled task (cron)
