@@ -18,13 +18,7 @@ PharmAgent AI is a multi-agent system that helps pharmacists check drug interact
 
 ---
 
-## Live Demo
-
-| | |
-|---|---|
-| **Dashboard** | [web-production-1f27a.up.railway.app/static/dashboard.html](https://web-production-1f27a.up.railway.app/static/dashboard.html) |
-| **API docs** | [web-production-1f27a.up.railway.app/docs](https://web-production-1f27a.up.railway.app/docs) |
-| **Health check** | [web-production-1f27a.up.railway.app/health](https://web-production-1f27a.up.railway.app/health) |
+## Demo
 
 ### Demo videos
 
