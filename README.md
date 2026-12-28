@@ -135,8 +135,8 @@ CHI numbers are validated against the Modulus 11 algorithm before any patient qu
 
 ```bash
 # 1. Clone
-git clone https://github.com/Maricikam/pharmagent
-cd pharmagent
+git clone https://github.com/Maricikam/PharmAgent-AI
+cd PharmAgent-AI
 
 # 2. Create virtual environment
 python -m venv venv
