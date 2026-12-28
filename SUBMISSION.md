@@ -110,13 +110,7 @@ The web dashboard demonstrates the full system in one place:
 - **Audit Log** — live table of all agent actions with timestamp, agent identity, and detail.
 - **Analytics** — three views driven by the Analytics Agent: patient prioritisation (urgency-scored patient cards grouped URGENT / HIGH / ROUTINE), anomaly detection (overdue collections, polypharmacy flags, stock shortage risk rendered as structured cards, not raw text), and workflow optimisation (AI recommendations parsed by timeframe and displayed as IMMEDIATE / THIS WEEK / NEXT MONTH action rows).
 
-## Live demo
-
-| | |
-|---|---|
-| **Dashboard** | https://web-production-1f27a.up.railway.app/static/dashboard.html |
-| **API docs** | https://web-production-1f27a.up.railway.app/docs |
-| **Health** | https://web-production-1f27a.up.railway.app/health |
+## Demo
 
 ### Demo videos
 

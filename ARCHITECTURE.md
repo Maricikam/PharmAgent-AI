@@ -182,8 +182,6 @@ FastAPI application exposing all agent functionality as HTTP endpoints. Includes
 - `GET /agents/analytics/workload` — prescriptions due per day (no AI call)
 - `GET /audit/logs` — recent audit trail entries (NFR-04 compliance)
 
-**Live:** https://web-production-1f27a.up.railway.app
-
 ---
 
 ## Datasets

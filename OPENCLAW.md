@@ -25,7 +25,7 @@ PharmAgent ships eight OpenClaw skills that let you control the pharmacy system 
 
 Follow the main `README.md` to deploy the FastAPI backend (Railway free tier recommended).
 
-Note your deployment URL — e.g. `https://web-production-1f27a.up.railway.app`
+Note your deployment URL — e.g. `https://your-pharmagent-url.up.railway.app`
 
 ### 2. Install OpenClaw
 

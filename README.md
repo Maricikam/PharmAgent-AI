@@ -285,7 +285,7 @@ pharmagent/
 
 ## Deployment
 
-Deployed on [Railway](https://railway.app). Uses PostgreSQL on Railway in production, SQLite locally.
+Can be deployed on [Railway](https://railway.app). Uses PostgreSQL on Railway, SQLite locally.
 
 Environment variables required:
 ```
