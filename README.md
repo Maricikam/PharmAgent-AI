@@ -24,8 +24,8 @@ PharmAgent AI is a multi-agent system that helps pharmacists check drug interact
 
 | | |
 |---|---|
-| **Dashboard walkthrough** | [▶ Watch on YouTube](https://youtu.be/BmkHsPRh1uE) |
-| **WhatsApp integration** | [▶ Watch on YouTube](https://youtu.be/lOdH7-khP-g) |
+| **Dashboard walkthrough** | [▶ Watch on YouTube](https://youtu.be/BmkHsPRh1uE) (turn on CC for captions) |
+| **WhatsApp integration** | [▶ Watch on YouTube](https://youtu.be/lOdH7-khP-g) (turn on CC for captions) |
 
 ### WhatsApp demo (via OpenClaw)
 
