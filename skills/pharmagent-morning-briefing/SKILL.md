@@ -32,11 +32,11 @@ Every request must include the API key header — without it the server returns 
 Fetch all three URLs in sequence:
 
 ```
-https://web-production-1f27a.up.railway.app/agents/stock-review?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/stock-review?api_key=pharmagent-2026
 
-https://web-production-1f27a.up.railway.app/stock/expiring?days=30&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/stock/expiring?days=30&api_key=pharmagent-2026
 
-https://web-production-1f27a.up.railway.app/agents/engagement-campaign?campaign_type=refill_reminder&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/engagement-campaign?campaign_type=refill_reminder&api_key=pharmagent-2026
 ```
 
 ## What it does

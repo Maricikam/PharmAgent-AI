@@ -23,13 +23,13 @@ Use this skill when a patient has run out of medication and cannot reach their G
 Use the GET form (all parameters in the URL — no POST body needed):
 
 ```
-https://web-production-1f27a.up.railway.app/agents/emergency-supply?medication=Warfarin+5mg&quantity=7&reason=Ran+out+over+weekend&patient_name=Thomas+Robertson&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/emergency-supply?medication=Warfarin+5mg&quantity=7&reason=Ran+out+over+weekend&patient_name=Thomas+Robertson&api_key=pharmagent-2026
 ```
 
 Or as a POST with query param auth:
 
 ```
-POST https://web-production-1f27a.up.railway.app/agents/emergency-supply?api_key=pharmagent-2026
+POST https://your-pharmagent-url.up.railway.app/agents/emergency-supply?api_key=pharmagent-2026
 Content-Type: application/json
 
 {

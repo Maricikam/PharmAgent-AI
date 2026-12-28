@@ -22,12 +22,12 @@ Use this skill before dispensing a new medication to check for interactions with
 ## How to use
 
 ```
-https://web-production-1f27a.up.railway.app/agents/interaction-check?nhs_number=<CHI>&new_medication_name=<medication>&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/interaction-check?nhs_number=<CHI>&new_medication_name=<medication>&api_key=pharmagent-2026
 ```
 
 Example:
 ```
-https://web-production-1f27a.up.railway.app/agents/interaction-check?nhs_number=1203480016&new_medication_name=Ibuprofen&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/interaction-check?nhs_number=1203480016&new_medication_name=Ibuprofen&api_key=pharmagent-2026
 ```
 
 **Parameters:**

@@ -27,25 +27,25 @@ Use this skill to get predictive insights about patients, detect anomalies, or r
 ### Patient prioritisation
 
 ```
-https://web-production-1f27a.up.railway.app/agents/analytics/prioritize-patients?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/analytics/prioritize-patients?api_key=pharmagent-2026
 ```
 
 ### Anomaly detection
 
 ```
-https://web-production-1f27a.up.railway.app/agents/analytics/anomalies?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/analytics/anomalies?api_key=pharmagent-2026
 ```
 
 ### Workflow optimisation
 
 ```
-https://web-production-1f27a.up.railway.app/agents/analytics/workflow?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/analytics/workflow?api_key=pharmagent-2026
 ```
 
 ### Workload preview (no AI call)
 
 ```
-https://web-production-1f27a.up.railway.app/agents/analytics/workload?days=7&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/analytics/workload?days=7&api_key=pharmagent-2026
 ```
 
 ## Output

@@ -22,7 +22,7 @@ Use this skill at the end of a shift to generate a structured handover note for 
 ## How to use
 
 ```
-https://web-production-1f27a.up.railway.app/agents/handover?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/handover?api_key=pharmagent-2026
 ```
 
 No parameters required.

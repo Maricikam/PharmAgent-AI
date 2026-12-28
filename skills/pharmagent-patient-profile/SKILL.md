@@ -24,13 +24,13 @@ Use this skill to look up what a patient is currently prescribed, without runnin
 ### By CHI number
 
 ```
-https://web-production-1f27a.up.railway.app/agents/patient-profile?nhs_number=1203480016&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/patient-profile?nhs_number=1203480016&api_key=pharmagent-2026
 ```
 
 ### By patient name
 
 ```
-https://web-production-1f27a.up.railway.app/agents/patient-profile?name=Margaret%20Campbell&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/patient-profile?name=Margaret%20Campbell&api_key=pharmagent-2026
 ```
 
 **Parameters:**

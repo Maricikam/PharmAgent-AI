@@ -25,19 +25,19 @@ Use this skill when asked about stock levels, medication supply, expiring items,
 ### Full stock review (recommended — triggers auto-reorders)
 
 ```
-https://web-production-1f27a.up.railway.app/agents/stock-review?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/stock-review?api_key=pharmagent-2026
 ```
 
 ### Check low stock only
 
 ```
-https://web-production-1f27a.up.railway.app/stock/low?api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/stock/low?api_key=pharmagent-2026
 ```
 
 ### Check near-expiry items
 
 ```
-https://web-production-1f27a.up.railway.app/stock/expiring?days=30&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/stock/expiring?days=30&api_key=pharmagent-2026
 ```
 
 ## Output

@@ -23,14 +23,14 @@ Use this skill to send proactive refill reminders to patients, or to check who n
 ## How to use
 
 ```
-https://web-production-1f27a.up.railway.app/agents/engagement-campaign?campaign_type=refill_reminder&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/engagement-campaign?campaign_type=refill_reminder&api_key=pharmagent-2026
 ```
 
 Other campaign types:
 ```
-https://web-production-1f27a.up.railway.app/agents/engagement-campaign?campaign_type=adherence_check&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/engagement-campaign?campaign_type=adherence_check&api_key=pharmagent-2026
 
-https://web-production-1f27a.up.railway.app/agents/engagement-campaign?campaign_type=seasonal&api_key=pharmagent-2026
+https://your-pharmagent-url.up.railway.app/agents/engagement-campaign?campaign_type=seasonal&api_key=pharmagent-2026
 ```
 
 **Parameters:**
